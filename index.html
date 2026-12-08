@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Nusantara Jaya | Mewah & Nyaman</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f3ec;
+      color: #0f1b33;
+      line-height: 1.6;
+    }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    
+    nav {
+      background: #0f1b33;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .logo {
+      font-family: 'Georgia', serif;
+      font-size: 24px;
+      font-weight: bold;
+      color: #d4af37;
+      text-decoration: none;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+    .wa-nav {
+      background: #d4af37;
+      color: #0f1b33 !important;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(15,27,51,0.8), rgba(15,27,51,0.8)),
+                  url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=90');
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+    }
+    .hero h1 {
+      font-family: 'Georgia', serif;
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      opacity: 0.95;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+    .btn-gold {
+      background: #d4af37;
+      color: #0f1b33;
+    }
+    .btn-white {
+      background: #fff;
+      color: #0f1b33;
+    }
+
+    .tentang {
+      padding: 80px 0;
+      background: #fff;
+    }
+    .section-title {
+      font-family: 'Georgia', serif;
+      font-size: 32px;
+      text-align: center;
+      margin-bottom: 10px;
+      color: #0f1b33;
+    }
+    .section-sub {
+      text-align: center;
+      color: #666;
+      margin-bottom: 50px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .grid-2 img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .fasilitas {
+      padding: 80px 0;
+      background: #f5f3ec;
+    }
+    .fas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .fas-card {
+      background: #fff;
+      padding: 30px 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .fas-card .emoji {
+      font-size: 40px;
+      margin-bottom: 15px;
+      display: block;
+    }
+
+    .kontak {
+      padding: 80px 0;
+      background: #0f1b33;
+      color: #fff;
+      text-align: center;
+    }
+    .kontak .section-title { color: #fff; }
+    .kontak .box {
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+    .kontak h3 { color: #d4af37; margin-bottom: 10px; }
+    .wa-big {
+      display: inline-block;
+      background: #d4af37;
+      color: #0f1b33;
+      padding: 18px 35px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      margin-top: 20px;
+      display: inline-block;
+    }
+
+    footer {
+      background: #0a1220;
+      color: #888;
+      text-align: center;
+      padding: 30px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero h1 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-content">
+      <a href="#" class="logo">HNJ Hotel Nusantara Jaya</a>
+      <div class="nav-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#fasilitas">Fasilitas</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://wa.me/6281234567890" target="_blank" class="wa-nav">WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Selamat Datang di<br>Hotel Nusantara Jaya</h1>
+      <p>Penginapan mewah dengan nuansa wayang Nusantara di pusat kota.</p>
+      <a href="https://wa.me/6281234567890" target="_blank" class="btn btn-gold">Pesan Sekarang</a>
+      <a href="#kontak" class="btn btn-white">Hubungi Kami</a>
+    </div>
+  </section>
+
+  <section class="tentang" id="tentang">
+    <div class="container">
+      <h2 class="section-title">Tentang Kami</h2>
+      <p class="section-sub">Kehangatan wayang, kenyamanan mewah</p>
+      <div class="grid-2">
+        <div>
+          <p>Hotel Nusantara Jaya adalah hotel mewah di pusat kota dengan konsep unik yang mengangkat elemen wayang Nusantara sebagai identitas visual utama. Kami percaya penginapan bukan sekadar tempat tidur, namun pengalaman yang menyentuh jiwa.</p>
+          <p style="margin-top: 20px;">Setiap sudut hotel dihiasi motif wayang yang elegan, mulai dari lobi hingga kamar tamu. Kombinasi warna navy dan emas menciptakan suasana mewah, tenang, dan modern.</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b91d?w=800&q=80" alt="Hotel Interior">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fasilitas" id="fasilitas">
+    <div class="container">
+      <h2 class="section-title">Fasilitas Hotel</h2>
+      <p class="section-sub">Segala kebutuhan anda terpenuhi di sini</p>
+      <div class="fas-grid">
+        <div class="fas-card"><span class="emoji">🏊</span><h3>Kolam Renang</h3><p>Outdoor dengan pemandangan indah</p></div>
+        <div class="fas-card"><span class="emoji">🍽️</span><h3>Restoran</h3><p>Hidangan khas Nusantara</p></div>
+        <div class="fas-card"><span class="emoji">🅿️</span><h3>Parkir Gratis</h3><p>Luas dan aman 24 jam</p></div>
+        <div class="fas-card"><span class="emoji">📶</span><h3>WiFi Gratis</h3><p>Cepat di seluruh area</p></div>
+        <div class="fas-card"><span class="emoji">💆</span><h3>Spa</h3><p>Perawatan tradisional</p></div>
+        <div class="fas-card"><span class="emoji">🏢</span><h3>Meeting Room</h3><p>Untuk reuni dan rapat</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kontak" id="kontak">
+    <div class="container">
+      <h2 class="section-title">Hubungi Kami</h2>
+      <p class="section-sub" style="color:#fff">Siap menginap dengan nyaman dan mewah?</p>
+      <div class="box">
+        <h3>Telepon</h3>
+        <p>+62 812-3456-7890 (Resepsionis 24 Jam)</p>
+      </div>
+      <div class="box">
+        <h3>Email</h3>
+        <p>info@hotelnusantarajaya.com</p>
+      </div>
+      <div class="box">
+        <h3>Alamat</h3>
+        <p>Jl. Nusantara Raya No. 88, Jakarta Pusat</p>
+      </div>
+      <a href="https://wa.me/6281234567890" target="_blank" class="wa-big">Chat WhatsApp Sekarang</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Hotel Nusantara Jaya. Hak cipta dilindungi.
+  </footer>
+
+</body>
+</html>
